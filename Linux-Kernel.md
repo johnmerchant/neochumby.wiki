@@ -1,6 +1,6 @@
 # Linux kernel for the Chumby Classic
 
-neochumby's sideload image runs Linux 5.9.16 with board support for the
+neochumby's sideload image runs Linux 7.2.13 with board support for the
 **Chumby Classic** (hardware
 3.8): a Freescale **i.MX21** (ARM926EJ-S, ARMv5, no FPU) with 64 MiB of
 SDRAM, 64 MiB of small-page NAND, a 320x240 TFT, a TI TSC2100 touchscreen
@@ -12,7 +12,15 @@ release with i.MX21 board-file support, and every driver uses its standard
 Linux subsystem (evdev, ALSA/ASoC, IIO, backlight) instead of the stock
 kernel's `/proc` and character-device interfaces.
 
+**7.2.13.** The board now also runs on Linux 7.2.13, with the i.MX21
+brought back as a device-tree platform: see [[Linux 7.2.13|Linux-7.2.13]].
+The sideload image builds 7.2.13; the 5.9.16 series below stays in
+`dist/patches/linux/5.9.16/` for reference.
+
 ## Pages
+
+- [[Linux 7.2.13|Linux-7.2.13]]: the 13-patch series on 7.2.13, the device
+  tree, and what changed from 5.9.16.
 
 - [[Drivers (5.9.16)|Drivers-5.9.16]]: every driver that was added or
   wired up, with the hardware facts behind it and where each one came from

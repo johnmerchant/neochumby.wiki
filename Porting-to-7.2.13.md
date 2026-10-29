@@ -1,5 +1,10 @@
 # Porting to 7.2.13
 
+> **Done:** the port followed this plan. See [[Linux 7.2.13|Linux-7.2.13]]
+> for the result, and for where it differed (fsl_ssi instead of imx-ssi,
+> a new keypad-port GPIO driver, the pwm-imx1 rework, an mxc_nand fix).
+> This page is kept as the background.
+
 Linux 7.2.13 is a stable release from 26 October 2026. Moving these
 drivers there is not a simple rebase. **Mainline dropped i.MX21 support
 right after 5.9**, so the board file and several drivers it depends on no

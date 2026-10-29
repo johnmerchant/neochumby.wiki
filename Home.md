@@ -7,5 +7,7 @@
   the hardware facts from Chumby's GPL source
 - [[Testing in QEMU|Testing-in-QEMU]]: how every driver is checked in the
   `chumby-classic` machine, and the bugs testing found
+- [[Linux 7.2.13|Linux-7.2.13]]: the i.MX21 as a device-tree platform on
+  7.2.13, which the sideload image now builds, and what changed from 5.9
 - [[Porting to 7.2.13|Porting-to-7.2.13]]: what upstream removed since 5.9,
-  and a plan for moving forward
+  and the plan the 7.2.13 port followed
