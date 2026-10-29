@@ -38,10 +38,16 @@ kernel's `/proc` and character-device interfaces.
 | Panel 320x240 16 bpp | fbdev | `imxfb` | yes: screenshot |
 
 The kernel patches are a 7-patch series against `v5.9.16`, listed on the
-driver page. They live in `dist/patches/linux/`, with their config in
-`dist/board/chumby-classic/linux.fragment`; `dist/build` applies them.
+driver page. They live in `dist/patches/linux/5.9.16/`, with their config
+in `dist/board/chumby-classic/linux.fragment`, and `dist/build` applies
+them. The defconfig fetches the kernel by version
+(`BR2_LINUX_KERNEL_CUSTOM_VERSION`), so Buildroot applies that folder to
+5.9.16 only. A different kernel version would need its own folder.
+
 After changing a patch, run Buildroot's `linux-dirclean` in the build
-volume first, because Buildroot doesn't re-apply changed patches to a kernel
-it has already extracted. Unverified details are marked as such on the driver
+volume first, because Buildroot doesn't re-apply changed patches to a
+kernel it has already extracted.
+
+Unverified details are marked as such on the driver
 page; the biggest are the accelerometer's exact part number and the
 codec's MCLK, neither of which the stock source states outright.
