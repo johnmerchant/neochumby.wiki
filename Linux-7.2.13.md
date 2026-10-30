@@ -5,9 +5,12 @@ to device tree. The 7.2.13 series brings it back as a **device-tree**
 platform, like the i.MX1 and i.MX27, and carries the Chumby Classic's
 drivers forward. The board file becomes `imx21-chumby-classic.dts`.
 
-The patches are in neochumby's `dist/patches/linux/7.2.13/` (PR #82), and
-the defconfig builds 7.2.13 with the DTB appended to the zImage. The
-fragment also turns off `MEDIA_SUPPORT`: 7.2's `imx_v4_v5_defconfig` would
+The patches are in neochumby's `dist/patches/linux/7.2.13/` (PR #82).
+`dist/build` still builds 5.9.16 by default; `NEOCHUMBY_DIST_KERNEL=7.2.13
+dist/build OUT` builds 7.2.13 (`chumby_classic_linux7_defconfig`,
+`linux7.fragment`), with the DTB appended to the zImage. The default stays
+5.9.16 until 7.2.13 has run on real hardware. The 7.2.13 fragment also
+turns off `MEDIA_SUPPORT`: 7.2's `imx_v4_v5_defconfig` would
 otherwise put about 150 DVB/tuner modules in the initramfs. The kernel
 branch is `neochumby-7.2` on top of `v7.2.13`.
 
